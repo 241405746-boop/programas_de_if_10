@@ -1,0 +1,11 @@
+#programa1
+#viridianatorresvega
+lunes=int(input("sueldodellunes"))
+martes=int(input("sueldodelmarteas"))
+miercoles=int(input("sueldodelmiercoles"))
+jueves=int(input("sueldodeljuavas"))
+viernes=int(input("sueldodelviernes"))
+savado=int(input("sueldodelsavado"))
+total=lunes+martes+miercoles+jueves+viernes+savado
+print("eltotaldetusaldoes")
+print("findelprograma")
